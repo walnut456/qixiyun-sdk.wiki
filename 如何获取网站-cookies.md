@@ -1,4 +1,4 @@
-关于浏览器：谷歌（Google Chrome），火狐（Firefox）
+关于浏览器：谷歌（Google Chrome），火狐（Firefox）等都可以，不要使用IE浏览器。
 1. 首先打开网站，登录账户。
 2. 打开浏览器审查元素，按 F12 打开。
 3. 点击 Console，输入以下命令获取 cookies
